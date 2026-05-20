@@ -30,6 +30,11 @@ ehthumbs.db
 # Mengabaikan file rahasia/credentials jika nanti Anda pakai API Key
 .streamlit/secrets.toml
 
+Scripts/
+etc/
+share/
+pyvenv.cfg
+
 # --- Data (Opsional) ---
 # Jika Anda TIDAK ingin file dataset CSV Anda terunggah ke GitHub karena ukurannya besar, 
 # hapus tanda pagar (#) pada baris di bawah ini:
