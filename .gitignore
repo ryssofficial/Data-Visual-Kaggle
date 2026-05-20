@@ -1,0 +1,36 @@
+# --- Python Lingkungan Kerja ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+
+# --- Editor / IDE ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+
+# --- Sistem Operasi ---
+.DS_Store
+.DS_Store?
+_MAC_
+Thumbs.db
+ehthumbs.db
+
+# --- Streamlit ---
+# Mengabaikan file rahasia/credentials jika nanti Anda pakai API Key
+.streamlit/secrets.toml
+
+# --- Data (Opsional) ---
+# Jika Anda TIDAK ingin file dataset CSV Anda terunggah ke GitHub karena ukurannya besar, 
+# hapus tanda pagar (#) pada baris di bawah ini:
+# *.csv
